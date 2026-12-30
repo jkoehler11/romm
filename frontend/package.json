@@ -117,7 +117,7 @@
     "rolldown": "1.2.18",
     "esbuild": "^0.28.1",
     "form-data": "^4.0.6",
-    "minimatch": "^11.0.5",
+    "minimatch": "^11.0.31",
     "@storybook/addon-vitest": {
       "vitest": "$vitest",
       "@vitest/browser": "$vitest",
